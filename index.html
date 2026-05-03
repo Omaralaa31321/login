@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Fair Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="side"></div>
+
+  <div class="forms">
+
+    <div class="tabs">
+      <button id="loginTab" class="active" onclick="showTab('login')">Login</button>
+      <button id="registerTab" onclick="showTab('register')">Create Account</button>
+    </div>
+
+    <!-- Login -->
+    <div id="login" class="panel active">
+      <h2>Welcome Back</h2>
+
+      <input type="email" id="loginEmail" placeholder="Email">
+      <input type="password" id="loginPassword" placeholder="Password">
+
+      <button class="submit" onclick="login()">Login</button>
+
+      <p><a href="forgot-password.html">Forgot Password?</a></p>
+
+      <p id="loginMsg"></p>
+    </div>
+
+    <!-- Register -->
+    <div id="register" class="panel">
+      <h2>Create Account</h2>
+
+      <input type="text" placeholder="Full Name">
+      <input type="email" placeholder="Email">
+      <input type="text" placeholder="Username">
+
+      <input type="password" id="password" placeholder="Password">
+      <input type="password" id="confirm" placeholder="Confirm Password">
+
+      <button class="submit" onclick="register()">Register</button>
+
+      <p id="regMsg"></p>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
